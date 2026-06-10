@@ -1,0 +1,34 @@
+.vertical-layout {
+    display: block;
+    min-height: 100vh;
+}
+
+.manga-scroll-img {
+    max-width: 900px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+}
+
+#mangaCarousel {
+    max-width: 900px;
+    width: 100%;
+}
+
+.manga-slide-img {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+    height: auto;
+}
+
+body.light-theme.bg-dark {
+    background-color: #121212 !important;
+}
+
+body.dark-theme.bg-dark {
+    background-color: #000000 !important;
+}

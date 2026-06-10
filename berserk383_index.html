@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MangaVerse - Manga Okuyucu</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="light-theme bg-dark text-light m-0 p-0">
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-black sticky-top shadow border-bottom border-secondary py-2"
+    >
+      <div class="container-fluid px-4">
+        <div class="d-flex align-items-center gap-3">
+          <a href="index.html" class="btn btn-outline-light btn-sm"
+            ><i class="bi bi-arrow-left me-1"></i> Anasayfa</a
+          >
+          <span class="navbar-brand fw-bold text-primary mb-0 fs-5"
+            >Berserk</span
+          >
+          <span class="badge bg-secondary">Bölüm</span>
+        </div>
+
+        <div class="d-flex align-items-center gap-2 my-2 my-lg-0">
+          <div class="btn-group btn-group-sm" role="group">
+            <button id="verticalModeBtn" class="btn btn-primary">
+              <i class="bi bi-file-earmark-slides me-1"></i> Alt Alta
+            </button>
+            <button id="horizontalModeBtn" class="btn btn-outline-primary">
+              <i class="bi bi-book me-1"></i> Yan Yana
+            </button>
+          </div>
+          <button id="themeToggle" class="btn btn-outline-primary btn-sm">
+            <i class="bi bi-moon-fill"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid p-0 m-0">
+      <div id="mangaViewerContainer" class="vertical-layout w-100 p-0 m-0">
+        <div
+          id="mangaCarousel"
+          class="carousel slide d-none mx-auto shadow"
+          data-bs-ride="false"
+          data-bs-interval="false"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active text-center">
+              <img src="berserk1.png" class="manga-slide-img" alt="Sayfa 1" />
+              <div class="bg-black text-muted p-2 small">Sayfa 1 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk2.png" class="manga-slide-img" alt="Sayfa 2" />
+              <div class="bg-black text-muted p-2 small">Sayfa 2 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk3.png" class="manga-slide-img" alt="Sayfa 3" />
+              <div class="bg-black text-muted p-2 small">Sayfa 3 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk4.png" class="manga-slide-img" alt="Sayfa 4" />
+              <div class="bg-black text-muted p-2 small">Sayfa 4 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk5.png" class="manga-slide-img" alt="Sayfa 5" />
+              <div class="bg-black text-muted p-2 small">Sayfa 5 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk6.png" class="manga-slide-img" alt="Sayfa 6" />
+              <div class="bg-black text-muted p-2 small">Sayfa 6 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk7.png" class="manga-slide-img" alt="Sayfa 7" />
+              <div class="bg-black text-muted p-2 small">Sayfa 7 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk8.png" class="manga-slide-img" alt="Sayfa 8" />
+              <div class="bg-black text-muted p-2 small">Sayfa 8 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk9.png" class="manga-slide-img" alt="Sayfa 9" />
+              <div class="bg-black text-muted p-2 small">Sayfa 9 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk10.png" class="manga-slide-img" alt="Sayfa 10" />
+              <div class="bg-black text-muted p-2 small">Sayfa 10 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk11.png" class="manga-slide-img" alt="Sayfa 11" />
+              <div class="bg-black text-muted p-2 small">Sayfa 11 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk12.png" class="manga-slide-img" alt="Sayfa 12" />
+              <div class="bg-black text-muted p-2 small">Sayfa 12 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk13.png" class="manga-slide-img" alt="Sayfa 13" />
+              <div class="bg-black text-muted p-2 small">Sayfa 13 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk14.png" class="manga-slide-img" alt="Sayfa 14" />
+              <div class="bg-black text-muted p-2 small">Sayfa 14 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk15.png" class="manga-slide-img" alt="Sayfa 15" />
+              <div class="bg-black text-muted p-2 small">Sayfa 15 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk16.png" class="manga-slide-img" alt="Sayfa 16" />
+              <div class="bg-black text-muted p-2 small">Sayfa 16 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk17.png" class="manga-slide-img" alt="Sayfa 17" />
+              <div class="bg-black text-muted p-2 small">Sayfa 17 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk18.png" class="manga-slide-img" alt="Sayfa 18" />
+              <div class="bg-black text-muted p-2 small">Sayfa 18 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk19.png" class="manga-slide-img" alt="Sayfa 19" />
+              <div class="bg-black text-muted p-2 small">Sayfa 19 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk20.png" class="manga-slide-img" alt="Sayfa 20" />
+              <div class="bg-black text-muted p-2 small">Sayfa 20 / 21</div>
+            </div>
+            <div class="carousel-item text-center">
+              <img src="berserk21.png" class="manga-slide-img" alt="Sayfa 21" />
+              <div class="bg-black text-muted p-2 small">Sayfa 21 / 21</div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#mangaCarousel"
+            data-bs-slide="prev"
+          >
+            <span
+              class="carousel-control-prev-icon bg-dark rounded-circle p-3"
+            ></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#mangaCarousel"
+            data-bs-slide="next"
+          >
+            <span
+              class="carousel-control-next-icon bg-dark rounded-circle p-3"
+            ></span>
+          </button>
+        </div>
+
+        <div
+          id="verticalPages"
+          class="w-100 p-0 m-0 d-flex flex-column align-items-center"
+        >
+          <img src="berserk1.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 1" />
+          <img src="berserk2.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 2" />
+          <img src="berserk3.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 3" />
+          <img src="berserk4.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 4" />
+          <img src="berserk5.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 5" />
+          <img src="berserk6.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 6" />
+          <img src="berserk7.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 7" />
+          <img src="berserk8.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 8" />
+          <img src="berserk9.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 9" />
+          <img src="berserk10.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 10" />
+          <img src="berserk11.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 11" />
+          <img src="berserk12.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 12" />
+          <img src="berserk13.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 13" />
+          <img src="berserk14.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 14" />
+          <img src="berserk15.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 15" />
+          <img src="berserk16.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 16" />
+          <img src="berserk17.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 17" />
+          <img src="berserk18.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 18" />
+          <img src="berserk19.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 19" />
+          <img src="berserk20.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 20" />
+          <img src="berserk21.png" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 21" />
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="bg-black border-top border-secondary text-center py-4 text-muted small"
+    >
+      <div class="container">
+        <p class="mb-0 fw-bold text-uppercase tracking-wider">
+          Bölümün Sonuna Geldiniz
+        </p>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

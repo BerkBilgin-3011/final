@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangaVerse - Manga Okuyucu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="aot139_style.css">
+</head>
+<body class="dark-theme bg-dark text-light m-0 p-0">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top shadow border-bottom border-secondary py-2">
+        <div class="container-fluid px-4">
+            <div class="d-flex align-items-center gap-3">
+                <a href="index.html" class="btn btn-outline-light btn-sm"><i class="bi bi-arrow-left me-1"></i> Anasayfa</a>
+                <span class="navbar-brand fw-bold text-primary mb-0 fs-5">AOT</span>
+                <span class="badge bg-secondary">AOT Bölüm 139</span>
+            </div>
+
+            <div class="d-flex align-items-center gap-2 my-2 my-lg-0">
+                <div class="btn-group btn-group-sm" role="group">
+                    <button id="verticalModeBtn" class="btn btn-primary"><i class="bi bi-file-earmark-slides me-1"></i> Alt Alta</button>
+                    <button id="horizontalModeBtn" class="btn btn-outline-primary"><i class="bi bi-book me-1"></i> Yan Yana</button>
+                </div>
+                <button id="themeToggle" class="btn btn-outline-light btn-sm"><i class="bi bi-sun-fill"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0 m-0">
+        <div id="mangaViewerContainer" class="vertical-layout w-100 p-0 m-0">
+            
+            <div id="mangaCarousel" class="carousel slide d-none mx-auto shadow" data-bs-ride="false" data-bs-interval="false">
+                <div class="carousel-inner">
+                    <div class="carousel-item active text-center">
+                        <img src="aot02.jpg" class="manga-slide-img" alt="Sayfa 2">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 2 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot03.jpg" class="manga-slide-img" alt="Sayfa 3">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 3 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot04.jpg" class="manga-slide-img" alt="Sayfa 4">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 4 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot05.jpg" class="manga-slide-img" alt="Sayfa 5">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 5 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot06.jpg" class="manga-slide-img" alt="Sayfa 6">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 6 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot07.jpg" class="manga-slide-img" alt="Sayfa 7">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 7 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot08.jpg" class="manga-slide-img" alt="Sayfa 8">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 8 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot09.jpg" class="manga-slide-img" alt="Sayfa 9">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 9 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot10.jpg" class="manga-slide-img" alt="Sayfa 10">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 10 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot11.jpg" class="manga-slide-img" alt="Sayfa 11">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 11 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot12.jpg" class="manga-slide-img" alt="Sayfa 12">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 12 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot13.jpg" class="manga-slide-img" alt="Sayfa 13">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 13 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot14.jpg" class="manga-slide-img" alt="Sayfa 14">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 14 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot15.jpg" class="manga-slide-img" alt="Sayfa 15">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 15 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot16.jpg" class="manga-slide-img" alt="Sayfa 16">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 16 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot17.jpg" class="manga-slide-img" alt="Sayfa 17">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 17 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot18.jpg" class="manga-slide-img" alt="Sayfa 18">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 18 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot19.jpg" class="manga-slide-img" alt="Sayfa 19">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 19 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot20.jpg" class="manga-slide-img" alt="Sayfa 20">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 20 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot21.jpg" class="manga-slide-img" alt="Sayfa 21">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 21 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot22.jpg" class="manga-slide-img" alt="Sayfa 22">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 22 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot23.jpg" class="manga-slide-img" alt="Sayfa 23">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 23 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot24.jpg" class="manga-slide-img" alt="Sayfa 24">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 24 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot25.jpg" class="manga-slide-img" alt="Sayfa 25">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 25 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot26.jpg" class="manga-slide-img" alt="Sayfa 26">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 26 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot27.jpg" class="manga-slide-img" alt="Sayfa 27">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 27 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot28.jpg" class="manga-slide-img" alt="Sayfa 28">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 28 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot29.jpg" class="manga-slide-img" alt="Sayfa 29">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 29 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot30.jpg" class="manga-slide-img" alt="Sayfa 30">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 30 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot31.jpg" class="manga-slide-img" alt="Sayfa 31">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 31 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot32.jpg" class="manga-slide-img" alt="Sayfa 32">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 32 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot33.jpg" class="manga-slide-img" alt="Sayfa 33">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 33 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot34.jpg" class="manga-slide-img" alt="Sayfa 34">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 34 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot35.jpg" class="manga-slide-img" alt="Sayfa 35">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 35 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot36.jpg" class="manga-slide-img" alt="Sayfa 36">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 36 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot37.jpg" class="manga-slide-img" alt="Sayfa 37">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 37 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot38.jpg" class="manga-slide-img" alt="Sayfa 38">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 38 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot39.jpg" class="manga-slide-img" alt="Sayfa 39">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 39 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot40.jpg" class="manga-slide-img" alt="Sayfa 40">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 40 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot41.jpg" class="manga-slide-img" alt="Sayfa 41">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 41 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot42.jpg" class="manga-slide-img" alt="Sayfa 42">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 42 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot43.jpg" class="manga-slide-img" alt="Sayfa 43">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 43 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot44.jpg" class="manga-slide-img" alt="Sayfa 44">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 44 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot45.jpg" class="manga-slide-img" alt="Sayfa 45">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 45 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot46.jpg" class="manga-slide-img" alt="Sayfa 46">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 46 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot47.jpg" class="manga-slide-img" alt="Sayfa 47">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 47 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot48.jpg" class="manga-slide-img" alt="Sayfa 48">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 48 / 49</div>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="aot49.jpg" class="manga-slide-img" alt="Sayfa 49">
+                        <div class="page-counter bg-black text-muted p-2 small">Sayfa 49 / 49</div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#mangaCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#mangaCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+                </button>
+            </div>
+
+            <div id="verticalPages" class="w-100 p-0 m-0 d-flex flex-column align-items-center">
+                <img src="aot02.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 2">
+                <img src="aot03.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 3">
+                <img src="aot04.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 4">
+                <img src="aot05.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 5">
+                <img src="aot06.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 6">
+                <img src="aot07.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 7">   
+                <img src="aot08.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 8">
+                <img src="aot09.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 9">
+                <img src="aot10.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 10">
+                <img src="aot11.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 11">
+                <img src="aot12.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 12">
+                <img src="aot13.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 13">
+                <img src="aot14.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 14">   
+                <img src="aot15.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 15">
+                <img src="aot16.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 16">
+                <img src="aot17.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 17">
+                <img src="aot18.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 18">
+                <img src="aot19.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 19">
+                <img src="aot20.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 20">
+                <img src="aot21.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 21">
+                <img src="aot22.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 22">
+                <img src="aot23.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 23">
+                <img src="aot24.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 24">
+                <img src="aot25.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 25">
+                <img src="aot26.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 26">
+                <img src="aot27.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 27">
+                <img src="aot28.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 28">
+                <img src="aot29.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 29">
+                <img src="aot30.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 30">
+                <img src="aot31.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 31">
+                <img src="aot32.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 32">
+                <img src="aot33.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 33">
+                <img src="aot34.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 34">
+                <img src="aot35.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 35">
+                <img src="aot36.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 36">
+                <img src="aot37.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 37">
+                <img src="aot38.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 38">
+                <img src="aot39.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 39">
+                <img src="aot40.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 40">
+                <img src="aot41.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 41">
+                <img src="aot42.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 42">
+                <img src="aot43.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 43">
+                <img src="aot44.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 44">
+                <img src="aot45.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 45">
+                <img src="aot46.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 46">
+                <img src="aot47.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 47">
+                <img src="aot48.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 48">
+                <img src="aot49.jpg" class="manga-scroll-img p-0 m-0 border-0" alt="Sayfa 49">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer-bg bg-black border-top border-secondary text-center py-4 text-muted small">
+        <div class="container">
+            <p class="mb-0 fw-bold text-uppercase tracking-wider">Bölümün Sonuna Geldiniz</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="aot139_app.js"></script>
+</body>
+</html>

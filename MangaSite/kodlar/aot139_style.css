@@ -1,0 +1,38 @@
+.manga-scroll-img {
+    max-width: 800px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.manga-slide-img {
+    max-height: 85vh;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+#mangaCarousel {
+    max-width: 800px;
+    width: 100%;
+}
+
+body.light-theme {
+    background-color: #f8f9fa !important;
+    color: #212529 !important;
+}
+
+body.light-theme .page-counter {
+    background-color: #e9ecef !important;
+    color: #495057 !important;
+}
+
+body.light-theme .footer-bg {
+    background-color: #e9ecef !important;
+    color: #6c757d !important;
+}
+
+body.dark-theme .page-counter, 
+body.dark-theme .footer-bg {
+    background-color: #000000 !important;
+    color: #6c757d !important;
+}
